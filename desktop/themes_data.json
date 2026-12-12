@@ -1,0 +1,194 @@
+[
+ {
+  "id": "dark-red",
+  "name": "Dark Red",
+  "group": "builtin",
+  "light": {
+   "foreground": "#2b1111",
+   "background": "#fff8f8",
+   "highlight": "#c62828",
+   "highlight-foreground": "#ffffff",
+   "secondary": "#e8caca",
+   "surface": "#fff0f0",
+   "error": "#d32f2f"
+  },
+  "dark": {
+   "foreground": "#f5eaea",
+   "background": "#120708",
+   "highlight": "#b71c1c",
+   "highlight-foreground": "#ffffff",
+   "secondary": "#4a1f24",
+   "surface": "#1e0d10",
+   "error": "#ef5350"
+  }
+ },
+ {
+  "id": "dracula",
+  "name": "Dracula",
+  "group": "builtin",
+  "light": {
+   "foreground": "#1f1f1f",
+   "background": "#fffbeb",
+   "highlight": "#644ac9",
+   "highlight-foreground": "#ffffff",
+   "secondary": "#036a96",
+   "surface": "#e2deca",
+   "error": "#cb3a2a"
+  },
+  "dark": {
+   "foreground": "#f8f8f2",
+   "background": "#282a36",
+   "highlight": "#bd93f9",
+   "highlight-foreground": "#282a36",
+   "secondary": "#8be9fd",
+   "surface": "#44475a",
+   "error": "#ff5555"
+  }
+ },
+ {
+  "id": "gruvbox",
+  "name": "Gruvbox",
+  "group": "builtin",
+  "light": {
+   "foreground": "#3c3836",
+   "background": "#fbf1c7",
+   "highlight": "#458588",
+   "highlight-foreground": "#fbf1c7",
+   "secondary": "#8f3f71",
+   "surface": "#ebdbb2",
+   "error": "#cc241d"
+  },
+  "dark": {
+   "foreground": "#ebdbb2",
+   "background": "#282828",
+   "highlight": "#83a598",
+   "highlight-foreground": "#282828",
+   "secondary": "#d3869b",
+   "surface": "#3c3836",
+   "error": "#fb4934"
+  }
+ },
+ {
+  "id": "nord",
+  "name": "Nord",
+  "group": "builtin",
+  "light": {
+   "foreground": "#2e3440",
+   "background": "#eceff4",
+   "highlight": "#5e81ac",
+   "highlight-foreground": "#ffffff",
+   "secondary": "#8fbcbb",
+   "surface": "#e5e9f0",
+   "error": "#bf616a"
+  },
+  "dark": {
+   "foreground": "#eceff4",
+   "background": "#2e3440",
+   "highlight": "#88c0d0",
+   "highlight-foreground": "#2e3440",
+   "secondary": "#b48ead",
+   "surface": "#3b4252",
+   "error": "#bf616a"
+  }
+ },
+ {
+  "id": "rosa",
+  "name": "Rosa",
+  "group": "builtin",
+  "light": {
+   "foreground": "#4a2133",
+   "background": "#fff6f9",
+   "highlight": "#d6336c",
+   "highlight-foreground": "#ffffff",
+   "secondary": "#f2b8cf",
+   "surface": "#ffe8f0",
+   "error": "#c92a2a",
+   "hero-start": "#b3235b",
+   "hero-mid": "#c62a68",
+   "hero-end": "#d03a73",
+   "hero-foreground": "#ffffff"
+  },
+  "dark": {
+   "foreground": "#fce9f1",
+   "background": "#1d1016",
+   "highlight": "#f06595",
+   "highlight-foreground": "#2b0f1b",
+   "secondary": "#a64d79",
+   "surface": "#3a1f2e",
+   "error": "#ff6b6b"
+  }
+ },
+ {
+  "id": "solarized",
+  "name": "Solarized",
+  "group": "builtin",
+  "light": {
+   "foreground": "#586e75",
+   "background": "#fdf6e3",
+   "highlight": "#268bd2",
+   "highlight-foreground": "#fdf6e3",
+   "secondary": "#2aa198",
+   "surface": "#eee8d5",
+   "error": "#dc322f"
+  },
+  "dark": {
+   "foreground": "#839496",
+   "background": "#002b36",
+   "highlight": "#268bd2",
+   "highlight-foreground": "#fdf6e3",
+   "secondary": "#2aa198",
+   "surface": "#073642",
+   "error": "#dc322f"
+  }
+ },
+ {
+  "id": "tokyo-night",
+  "name": "Tokyo Night",
+  "group": "builtin",
+  "light": {
+   "foreground": "#3760bf",
+   "background": "#e1e2e7",
+   "highlight": "#2e7de9",
+   "highlight-foreground": "#ffffff",
+   "secondary": "#9854f1",
+   "surface": "#d5d6db",
+   "error": "#f52a65"
+  },
+  "dark": {
+   "foreground": "#c0caf5",
+   "background": "#1a1b26",
+   "highlight": "#7aa2f7",
+   "highlight-foreground": "#1a1b26",
+   "secondary": "#bb9af7",
+   "surface": "#24283b",
+   "error": "#f7768e"
+  }
+ },
+ {
+  "id": "turquoise",
+  "name": "Turquoise",
+  "group": "builtin",
+  "light": {
+   "foreground": "#163a3a",
+   "background": "#f2fffd",
+   "highlight": "#008c8c",
+   "highlight-foreground": "#ffffff",
+   "secondary": "#00afa5",
+   "surface": "#d9f5f1",
+   "error": "#c93c4a",
+   "hero-start": "#00696b",
+   "hero-mid": "#007474",
+   "hero-end": "#008080",
+   "hero-foreground": "#ffffff"
+  },
+  "dark": {
+   "foreground": "#d9fffb",
+   "background": "#071f20",
+   "highlight": "#35d0c5",
+   "highlight-foreground": "#062324",
+   "secondary": "#63e6d8",
+   "surface": "#103637",
+   "error": "#ff6b78"
+  }
+ }
+]
