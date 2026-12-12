@@ -1,10 +1,17 @@
 # Seguridad y privacidad
 
+**Versiones con soporte:** solo la última publicada (app de escritorio, extensión y firmware se versionan juntos).
+
 - La app **no tiene telemetría ni cuentas**. Los datos viven en la carpeta de configuración del usuario.
 - Conexiones de red: tu ESP-01S (HTTP en red local, sin cifrar), el calendario `https` que suscribas (opcional), `ice5.somafm.com` y, solo si pulsas «Buscar actualizaciones», `api.github.com`.
 - El enlace de un calendario suscrito se guarda en `config.json` (permisos 600 en Linux/macOS). Trátalo como una contraseña. Los respaldos no lo incluyen. La carpeta de datos tiene permisos 700 en Linux/macOS.
-- Puedes borrar todos tus datos desde Ajustes → Acerca de → «Borrar todos mis datos…».
+- Puedes borrar todos tus datos desde Ajustes → Datos → «Borrar todos mis datos…».
+- **Enlace de calendario local (opcional, apagado por defecto):** si activas «Enlace de suscripción en este equipo», la app sirve tus sesiones planificadas en `http://127.0.0.1:<puerto>/calendario/<clave>.ics`, solo dentro de tu equipo. La clave es aleatoria (16 bytes, `secrets`), se compara en tiempo constante, un enlace equivocado o con la opción apagada da 404, se valida la cabecera `Host` y no hay CORS. Trátala como una contraseña: no va en respaldos ni en registros, y puedes generar otra en cualquier momento con «Cambiar enlace». Google Calendar y Outlook web no pueden leer una dirección local (sus servidores no llegan a tu equipo); para ellos usa el archivo .ics.
+- **No molestar (opcional, apagado por defecto):** en Linux ejecuta `gsettings` o `xfconf-query` con argumentos fijos (nunca texto del usuario) para silenciar los avisos del escritorio. Guarda el valor anterior en `dnd_state.json` *antes* de cambiarlo, lo restaura al terminar, al cerrar la app y al volver a abrirla si se cerró de golpe, y no toca nada si ya tenías No molestar activado. En Windows no hace nada.
+- **Firmware (ESP-01S / ESP32):** habla HTTP sin cifrar y sin autenticación, así que es solo para tu red local; no lo expongas a internet. Las rutas que cambian algo rechazan cualquier petición que lleve la cabecera `Origin` (HTTP 403): los navegadores la añaden siempre en las peticiones entre sitios, de modo que una página web que visites no puede iniciar, detener ni borrar nada en tu temporizador desde dentro de tu red. La app de escritorio y `curl` no la envían.
+- **Extensión:** solo habla con el puente local de la app (`127.0.0.1`), que exige una cabecera propia y valida `Host`. Bloquea por nombre de servidor (no por expresión regular sobre la URL), así que `usuario@sitio.com` o `sitio.com.` no esquivan una regla.
 - El bloqueo de apps solo cierra procesos de tu lista y nunca la propia app ni procesos críticos del sistema.
+- **Modo «permitir» para aplicaciones (opcional):** es el más delicado, porque cierra lo que *no* está en la lista. Por eso solo actúa sobre procesos con una ventana de aplicación a la vista (`appwin.py`: `EnumWindows` en Windows, `_NET_CLIENT_LIST` en X11), nunca sobre servicios, el escritorio, el audio o los procesos de la lista de protegidos, ni sobre la propia app, sus procesos padre ni lo que abre una aplicación permitida. Con la lista vacía, o si el escritorio no permite saber qué ventanas hay (Wayland puro), no hace nada y la interfaz lo avisa. En modo «permitir» para sitios web, la extensión no bloquea la red local (`localhost`, `127.0.0.1`, direcciones privadas) para no cortar el puente con la app; con la lista vacía no bloquea nada.
 
 ## Reportar una vulnerabilidad
 Abre un *Security advisory* privado en la pestaña **Security** del repositorio (o un issue sin detalles sensibles pidiendo contacto).

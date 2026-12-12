@@ -1,0 +1,9 @@
+# Solo configuración de herramientas: el proyecto no se instala con pip (la app se ejecuta con `python main.py` desde desktop/).
+[tool.ruff]
+line-length = 140
+target-version = "py39"
+extend-exclude = ["dist", "build"]
+
+[tool.ruff.lint]
+# E9: errores de sintaxis · F: pyflakes (nombres sin definir, imports sin usar…) · B023: funciones que capturan la variable de un bucle
+select = ["E9", "F", "B023"]
